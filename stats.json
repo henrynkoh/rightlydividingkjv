@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-02T13:59:26Z",
+  "updated": "2026-11-03T13:50:45Z",
   "youtube": {
     "channel": "https://www.youtube.com/@rightlydividingkjv",
     "subscribers": 19,
     "subscribers_gained_28d": 3,
     "videos": "5.2K",
-    "views_28d": 5901,
-    "watch_hours_28d": 198.2,
-    "views_48h": 505,
-    "range": "Oct 5 – Nov 1, 2026"
+    "views_28d": 5566,
+    "watch_hours_28d": 183.9,
+    "views_48h": 290,
+    "range": "Oct 6 – Nov 2, 2026"
   },
   "blogger": {
     "blog": "https://rightlydividingkjv.blogspot.com",
@@ -19,10 +19,6 @@
     "views_this_month": 0,
     "views_last_month": 332,
     "views_7d": [
-      [
-        "Oct 26",
-        6
-      ],
       [
         "Oct 27",
         1
@@ -45,6 +41,10 @@
       ],
       [
         "Nov 1",
+        0
+      ],
+      [
+        "Nov 2",
         0
       ]
     ]
