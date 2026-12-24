@@ -2,9 +2,10 @@
 Enables GitHub Pages for henrynkoh/rightlydividingkjv
 Run once in Terminal: python3 enable_pages.py
 """
-import urllib.request, urllib.error, json
+import os, urllib.request, urllib.error, json
 
-TOKEN = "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"
+# Set GITHUB_TOKEN in your environment; never commit tokens
+TOKEN = os.environ["GITHUB_TOKEN"]
 OWNER = "henrynkoh"
 REPO  = "rightlydividingkjv"
 
