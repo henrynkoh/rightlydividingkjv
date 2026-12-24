@@ -7,7 +7,8 @@ Run: pip install elevenlabs
 from elevenlabs.client import ElevenLabs
 import os
 
-API_KEY = "sk_2e49be7e4277bd72ca377bd406620d4c186a42ad87c7332a"
+# Set ELEVENLABS_API_KEY in your environment; never commit API keys
+API_KEY = os.environ["ELEVENLABS_API_KEY"]
 VOICE_ID = "21m00Tcm4TlvDq8ikWAM"  # Rachel (multilingual) — change if needed
 MODEL   = "eleven_multilingual_v2"   # supports Korean + English
 
